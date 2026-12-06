@@ -62,9 +62,21 @@ I enjoy building modern web applications that solve real-world problems, explori
 
 ---
 
+
 ## 📫 Connect With Me
 
-- GitHub: [@Chala-ashenafi621](https://github.com/Chala-ashenafi621)
+<p align="left">
+  <a href="mailto:chalaashenafi5@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/chala-ashenafi/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Chala-ashenafi621">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
 
 ---
 
