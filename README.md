@@ -1,83 +1,144 @@
 # 👋 Hi, I'm Chala Ashenafi
 
-🚀 Full-Stack Developer | CSE Student | Builder | Lifelong Learner
+\<div align="center">
 
-I enjoy building modern web applications that solve real-world problems, exploring new technologies, and turning ideas into working software.
+# ✨ Chala Ashenafi
 
----
+### Full-Stack Developer | Computer Science & Engineering Student | Software Engineer in Progress
 
-## 👨‍💻 About Me
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Software;Exploring+AI+%26+Intelligent+Systems;Learning.+Building.+Growing](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Software;Exploring+AI+%26+Intelligent+Systems;Learning.+Building.+Growing)." alt="Typing SVG" />
 
-- 🎓 Computer Science and Engineering student at ASTU
-- 🌱 Learning and building full-stack applications
-- 💡 Interested in software engineering, AI, and problem-solving
-- 🔨 Working on projects that make everyday tasks easier
-- 🎯 Always improving my development skills
+\<p>   \<img src="[https://img.shields.io/badge/Focus-Full--Stack%20Development-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Focus-Full--Stack%20Development-8B5CF6?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/University-ASTU-2563EB?style=for-the-badge](https://img.shields.io/badge/University-ASTU-2563EB?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Mindset-Continuous%20Growth-10B981?style=for-the-badge](https://img.shields.io/badge/Mindset-Continuous%20Growth-10B981?style=for-the-badge)"/> \</p>
+
+\</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 About Me
 
-### 💻 Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+I'm **Chala Ashenafi**, a Computer Science and Engineering student at Adama Science and Technology University (ASTU), passionate about software engineering, full-stack development, and building technology that solves real-world problems.
 
-### 🌐 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+I enjoy transforming ideas into practical applications, exploring modern development tools, and continuously improving my engineering skills through hands-on projects.
 
-### ⚙️ Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+- 🎓 Computer Science & Engineering student at ASTU
+- 💻 Building full-stack web applications and software solutions
+- 🤖 Exploring Artificial Intelligence and intelligent systems
+- 🧠 Interested in problem-solving, system design, and software engineering
+- 🌱 Continuously learning, experimenting, and building
+- 🎯 My goal is to create impactful, reliable, and meaningful software
 
-### 🔧 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+> **Code with purpose. Build with passion. Improve every day.**
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ Technologies & Tools
 
-- **FieldTrack** — Offline-first field issue tracking system
-- **Yosti Store** — E-commerce platform
-- **ASTU Lost & Found** — Campus lost and found application
-- **ASTU Study Companion** — AI-powered learning assistant
+\<div align="center">
 
----
+### Languages
 
-## 📊 GitHub Statistics
+\<img src="[https://skillicons.dev/icons?i=js,ts,python,java](https://skillicons.dev/icons?i=js,ts,python,java)" />
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Chala-ashenafi621&show_icons=true&theme=tokyonight&hide_border=true)
+### Frontend Development
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chala-ashenafi621&layout=compact&theme=tokyonight&hide_border=true)
+\<img src="[https://skillicons.dev/icons?i=react,html,css,tailwind,vite](https://skillicons.dev/icons?i=react,html,css,tailwind,vite)" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Chala-ashenafi621&theme=tokyonight&hide_border=true)
+### Backend & Databases
 
----
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres)" />
 
+### Development Tools
 
-## 📫 Connect With Me
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
 
-<p align="left">
-  <a href="mailto:chalaashenafi5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/chala-ashenafi/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Chala-ashenafi621">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
+\</div>
 
 ---
 
-⭐ *Building, learning, and improving one project at a time.*
+## 💡 Featured Projects
+
+### 🚧 FieldTrack
+
+**Offline-First Field Issue Tracking System**
+
+A full-stack application designed to help field workers report infrastructure issues, manage assignments, and track resolution—even with limited internet connectivity.
+
+- Offline reporting and synchronization
+- Role-based access control
+- Issue tracking and management workflow
+
+### 🛍️ Yosti Store
+
+**Modern E-Commerce Platform**
+
+An online shopping platform designed to connect customers and merchants with streamlined product management and purchasing workflows.
+
+- Customer, merchant, and administrator roles
+- Product and order management
+- Modern responsive interface
+
+### 🎓 ASTU Study Companion
+
+**AI-Powered Learning Assistant**
+
+An intelligent learning platform designed to help students interact with academic materials and improve their study experience.
+
+- AI-assisted learning
+- Academic material processing
+- Interactive study experience
+
+### 🔎 ASTU Lost & Found
+
+**Campus Lost and Found Application**
+
+A digital solution that helps students report, discover, and recover lost belongings within the university community.
+
+---
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Chala-ashenafi621&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Chala-ashenafi621\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Chala-ashenafi621&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Chala-ashenafi621\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Chala-ashenafi621&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Chala-ashenafi621\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🐍 Contribution Journey
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/Chala-ashenafi621/Chala-ashenafi621/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Chala-ashenafi621/Chala-ashenafi621/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
+
+\</div>
+
+---
+
+## 🤝 Let's Connect
+
+\<div align="center">
+
+\<a href="mailto\:chalaashenafi5\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<a href="[https://www.linkedin.com/in/chala-ashenafi/](https://www.linkedin.com/in/chala-ashenafi/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="[https://github.com/Chala-ashenafi621](https://github.com/Chala-ashenafi621)"> \<img src="[https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 🌌 Building the future, one commit at a time.
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,12,20\&height=120\&section=footer)" />
+
+\</div>
