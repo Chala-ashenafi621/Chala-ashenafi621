@@ -1,144 +1,97 @@
-# 👋 Hi, I'm Chala Ashenafi
+# Hi, I'm Chala Ashenafi 👋
 
-\<div align="center">
+<div align="center">
 
-# ✨ Chala Ashenafi
+<h2>Full-Stack Developer | CSE Student at ASTU</h2>
 
-### Full-Stack Developer | Computer Science & Engineering Student | Software Engineer in Progress
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Software;Exploring+AI+%26+Intelligent+Systems;Learning.+Building.+Growing" alt="Typing animation" />
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Software;Exploring+AI+%26+Intelligent+Systems;Learning.+Building.+Growing](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Software;Exploring+AI+%26+Intelligent+Systems;Learning.+Building.+Growing)." alt="Typing SVG" />
+<p>
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-8B5CF6?style=for-the-badge" alt="Full-stack development" />
+  <img src="https://img.shields.io/badge/University-ASTU-2563EB?style=for-the-badge" alt="ASTU" />
+  <img src="https://img.shields.io/badge/Mindset-Continuous%20Growth-10B981?style=for-the-badge" alt="Continuous growth" />
+</p>
 
-\<p>   \<img src="[https://img.shields.io/badge/Focus-Full--Stack%20Development-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Focus-Full--Stack%20Development-8B5CF6?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/University-ASTU-2563EB?style=for-the-badge](https://img.shields.io/badge/University-ASTU-2563EB?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Mindset-Continuous%20Growth-10B981?style=for-the-badge](https://img.shields.io/badge/Mindset-Continuous%20Growth-10B981?style=for-the-badge)"/> \</p>
-
-\</div>
+</div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-I'm **Chala Ashenafi**, a Computer Science and Engineering student at Adama Science and Technology University (ASTU), passionate about software engineering, full-stack development, and building technology that solves real-world problems.
-
-I enjoy transforming ideas into practical applications, exploring modern development tools, and continuously improving my engineering skills through hands-on projects.
+I'm a Computer Science and Engineering student at Adama Science and Technology University (ASTU), interested in software engineering, full-stack development, and building technology that solves real-world problems.
 
 - 🎓 Computer Science & Engineering student at ASTU
-- 💻 Building full-stack web applications and software solutions
+- 💻 Building web applications and software solutions
 - 🤖 Exploring Artificial Intelligence and intelligent systems
-- 🧠 Interested in problem-solving, system design, and software engineering
-- 🌱 Continuously learning, experimenting, and building
-- 🎯 My goal is to create impactful, reliable, and meaningful software
+- 🧠 Interested in problem-solving and software engineering
+- 🌱 Learning, experimenting, and improving through projects
 
-> **Code with purpose. Build with passion. Improve every day.**
-
----
-
-## 🛠️ Technologies & Tools
-
-\<div align="center">
-
-### Languages
-
-\<img src="[https://skillicons.dev/icons?i=js,ts,python,java](https://skillicons.dev/icons?i=js,ts,python,java)" />
-
-### Frontend Development
-
-\<img src="[https://skillicons.dev/icons?i=react,html,css,tailwind,vite](https://skillicons.dev/icons?i=react,html,css,tailwind,vite)" />
-
-### Backend & Databases
-
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres)" />
-
-### Development Tools
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
-
-\</div>
+> Code with purpose. Build with passion. Improve every day.
 
 ---
 
-## 💡 Featured Projects
+## Technologies & Tools
 
-### 🚧 FieldTrack
+<div align="center">
 
-**Offline-First Field Issue Tracking System**
+**Languages**
 
-A full-stack application designed to help field workers report infrastructure issues, manage assignments, and track resolution—even with limited internet connectivity.
+<img src="https://skillicons.dev/icons?i=js,ts,python,java" alt="JavaScript, TypeScript, Python, Java" />
 
-- Offline reporting and synchronization
-- Role-based access control
-- Issue tracking and management workflow
+**Frontend**
 
-### 🛍️ Yosti Store
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" alt="React, HTML, CSS, Tailwind CSS, Vite" />
 
-**Modern E-Commerce Platform**
+**Backend & Databases**
 
-An online shopping platform designed to connect customers and merchants with streamlined product management and purchasing workflows.
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres" alt="Node.js, Express, MongoDB, PostgreSQL" />
 
-- Customer, merchant, and administrator roles
-- Product and order management
-- Modern responsive interface
+**Tools**
 
-### 🎓 ASTU Study Companion
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Git, GitHub, VS Code, Linux" />
 
-**AI-Powered Learning Assistant**
-
-An intelligent learning platform designed to help students interact with academic materials and improve their study experience.
-
-- AI-assisted learning
-- Academic material processing
-- Interactive study experience
-
-### 🔎 ASTU Lost & Found
-
-**Campus Lost and Found Application**
-
-A digital solution that helps students report, discover, and recover lost belongings within the university community.
+</div>
 
 ---
 
-## 📊 GitHub Analytics
+## Featured Projects
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Chala-ashenafi621&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Chala-ashenafi621\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Chala-ashenafi621&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Chala-ashenafi621\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Chala-ashenafi621&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Chala-ashenafi621\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+- **FieldTrack** — Offline-first field issue reporting and tracking system.
+- **Yosti Store** — E-commerce platform with customer, merchant, and administrator workflows.
+- **ASTU Study Companion** — AI-assisted academic learning application.
+- **ASTU Lost & Found** — Campus-focused lost and found application.
 
 ---
 
-## 🐍 Contribution Journey
+## GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/Chala-ashenafi621/Chala-ashenafi621/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Chala-ashenafi621/Chala-ashenafi621/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Chala-ashenafi621&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chala-ashenafi621&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-\</div>
+<br />
 
----
+<img width="70%" src="https://streak-stats.demolab.com?user=Chala-ashenafi621&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-## 🤝 Let's Connect
-
-\<div align="center">
-
-\<a href="mailto\:chalaashenafi5\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\<a href="[https://www.linkedin.com/in/chala-ashenafi/](https://www.linkedin.com/in/chala-ashenafi/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/Chala-ashenafi621](https://github.com/Chala-ashenafi621)"> \<img src="[https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+## Let's Connect
 
-### 🌌 Building the future, one commit at a time.
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,12,20\&height=120\&section=footer)" />
+<a href="mailto:chalaashenafi5@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Chala" /></a>
+<a href="https://www.linkedin.com/in/chala-ashenafi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+<a href="https://github.com/Chala-ashenafi621"><img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 
-\</div>
+</div>
+
+<div align="center">
+
+### Building the future, one commit at a time.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Decorative footer" />
+
+</div>
