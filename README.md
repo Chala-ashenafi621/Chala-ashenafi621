@@ -1,34 +1,32 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&weight=700&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Chala+Ashenafi" alt="Chala Ashenafi animated name" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&weight=700&pause=1200&color=8B5CF6&center=true&vCenter=true&width=520&lines=Chala+Ashenafi" alt="Chala Ashenafi" />
 
-<h2>Full-Stack Developer | CSE Student at ASTU</h2>
+<h3>Full-Stack Developer · Computer Science & Engineering Student</h3>
+<p><strong>Adama Science and Technology University (ASTU)</strong></p>
 
 <p>
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-8B5CF6?style=for-the-badge" alt="Full-stack development" />
-  <img src="https://img.shields.io/badge/University-ASTU-2563EB?style=for-the-badge" alt="ASTU" />
-  <img src="https://img.shields.io/badge/Mindset-Continuous%20Growth-10B981?style=for-the-badge" alt="Continuous growth" />
+  <a href="https://github.com/Chala-ashenafi621"><img src="https://img.shields.io/badge/GitHub-Chala--ashenafi621-181717?style=flat&logo=github" alt="GitHub profile" /></a>
+  <a href="https://www.linkedin.com/in/chala-ashenafi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" alt="LinkedIn profile" /></a>
+  <a href="mailto:chalaashenafi5@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I'm a Computer Science and Engineering student at Adama Science and Technology University (ASTU), interested in software engineering, full-stack development, and building technology that solves real-world problems.
+I'm a Computer Science and Engineering student at Adama Science and Technology University with a strong interest in software engineering and full-stack development. I enjoy turning ideas into practical applications, learning through hands-on projects, and exploring how technology can solve real-world problems.
 
-- 🎓 Computer Science & Engineering student at ASTU
-- 💻 Building web applications and software solutions
-- 🤖 Exploring Artificial Intelligence and intelligent systems
-- 🧠 Interested in problem-solving and software engineering
-- 🌱 Learning, experimenting, and improving through projects
-
-> Code with purpose. Build with passion. Improve every day.
+- Building web applications with modern frontend and backend technologies
+- Interested in reliable, maintainable software and thoughtful user experiences
+- Exploring artificial intelligence and intelligent applications
+- Continuously strengthening problem-solving and engineering skills
 
 ---
 
-## Technologies & Tools
+## Technical Skills
 
 <div align="center">
 
@@ -44,7 +42,7 @@ I'm a Computer Science and Engineering student at Adama Science and Technology U
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres" alt="Node.js, Express, MongoDB, PostgreSQL" />
 
-**Tools**
+**Developer Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Git, GitHub, VS Code, Linux" />
 
@@ -52,16 +50,18 @@ I'm a Computer Science and Engineering student at Adama Science and Technology U
 
 ---
 
-## Featured Projects
+## Selected Projects
 
-- **FieldTrack** — Offline-first field issue reporting and tracking system.
-- **Yosti Store** — E-commerce platform with customer, merchant, and administrator workflows.
-- **ASTU Study Companion** — AI-assisted academic learning application.
-- **ASTU Lost & Found** — Campus-focused lost and found application.
+| Project | Overview |
+|---|---|
+| **FieldTrack** | Offline-first issue reporting and tracking, designed to support field workflows and synchronization. |
+| **Yosti Store** | E-commerce application with customer, merchant, and administrator experiences. |
+| **ASTU Study Companion** | AI-assisted learning application focused on supporting academic study. |
+| **ASTU Lost & Found** | Campus-oriented application for reporting and finding lost items. |
 
 ---
 
-## GitHub Analytics
+## GitHub Overview
 
 <div align="center">
 
@@ -76,20 +76,20 @@ I'm a Computer Science and Engineering student at Adama Science and Technology U
 
 ---
 
-## Let's Connect
+## Connect
 
 <div align="center">
 
 <a href="mailto:chalaashenafi5@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Chala" /></a>
 <a href="https://www.linkedin.com/in/chala-ashenafi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-<a href="https://github.com/Chala-ashenafi621"><img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+<a href="https://github.com/Chala-ashenafi621"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 
 </div>
 
 <div align="center">
 
-### Building the future, one commit at a time.
+*Building thoughtfully. Learning continuously. Shipping with purpose.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Decorative footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=footer" alt="Decorative footer" />
 
 </div>
