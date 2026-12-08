@@ -1,10 +1,8 @@
-# Hi, I'm Chala Ashenafi 👋
-
 <div align="center">
 
-<h2>Full-Stack Developer | CSE Student at ASTU</h2>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&weight=700&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Chala+Ashenafi" alt="Chala Ashenafi animated name" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Software;Exploring+AI+%26+Intelligent+Systems;Learning.+Building.+Growing" alt="Typing animation" />
+<h2>Full-Stack Developer | CSE Student at ASTU</h2>
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-8B5CF6?style=for-the-badge" alt="Full-stack development" />
